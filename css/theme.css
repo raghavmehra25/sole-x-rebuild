@@ -1,0 +1,227 @@
+
+/* =====================================
+   SOLE X — THEME SYSTEM
+===================================== */
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--forest);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .3s ease;
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  background: var(--forest);
+  color: var(--paper);
+}
+
+#themeIcon {
+  font-size: 16px;
+}
+
+/* DARK MODE COLOURS */
+
+body.dark-mode {
+  --forest: #d0dfd2;
+  --paper: #151d19;
+  --white: #202923;
+  --ink: #edf0e9;
+  --muted: #a1aaa0;
+  --line: #354139;
+}
+
+/* Main page */
+
+body.dark-mode {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Header */
+
+body.dark-mode .site-header {
+  background: rgba(21,29,25,.96);
+  border-color: #354139;
+}
+
+body.dark-mode .wordmark {
+  color: #d5e2d7;
+}
+
+body.dark-mode .main-nav a {
+  color: #c2ccc3;
+}
+
+body.dark-mode .main-nav .nav-social {
+  color: #e6a47c;
+}
+
+body.dark-mode .menu-toggle span {
+  background: #e5ebe5;
+}
+
+body.dark-mode .theme-toggle {
+  color: #e6a47c;
+  border-color: #526156;
+}
+
+body.dark-mode .theme-toggle:hover {
+  background: #d58b61;
+  color: #151d19;
+}
+
+/* Hero */
+
+body.dark-mode .hero-image-wrap,
+body.dark-mode .shoe-photo,
+body.dark-mode .story-page-image {
+  background: #252d28;
+}
+
+body.dark-mode .hero-image-wrap img,
+body.dark-mode .shoe-photo img,
+body.dark-mode .story-page-image img {
+  mix-blend-mode: normal;
+}
+
+body.dark-mode .hero-stamp {
+  color: #e6a47c;
+}
+
+body.dark-mode .hero-note {
+  color: #a1aaa0;
+}
+
+/* Collection */
+
+body.dark-mode .carousel-progress {
+  background: #39443c;
+}
+
+body.dark-mode .carousel-progress span {
+  background: #d58b61;
+}
+
+body.dark-mode .carousel-controls > p {
+  color: #d5e2d7;
+}
+
+body.dark-mode .carousel-buttons button {
+  border-color: #526156;
+  color: #d5e2d7;
+}
+
+body.dark-mode .carousel-buttons button:hover {
+  background: #d58b61;
+  color: #151d19;
+}
+
+body.dark-mode .shoe-number {
+  color: #d5e2d7;
+}
+
+/* Story */
+
+body.dark-mode .story-section,
+body.dark-mode .story-values {
+  background: #202d26;
+  color: #edf0e9;
+}
+
+/* Quote */
+
+body.dark-mode .quote-section {
+  background: #26332c;
+  color: #edf0e9;
+}
+
+/* Visit */
+
+body.dark-mode .visit-copy address {
+  color: #c2ccc3;
+}
+
+body.dark-mode .map-frame {
+  background: #26332c;
+}
+
+/* Read more */
+
+body.dark-mode .story-values article {
+  border-color: #526156;
+}
+
+body.dark-mode .story-values article > p {
+  color: #c1ccc4;
+}
+
+body.dark-mode .story-end > p {
+  color: #e6a47c;
+}
+
+/* Buttons */
+
+body.dark-mode .button-dark {
+  background: #d58b61;
+  color: #151d19;
+}
+
+body.dark-mode .button-dark:hover {
+  background: #e6a47c;
+}
+
+body.dark-mode .button-light {
+  background: #edf0e9;
+  color: #173d32;
+}
+
+/* Footer */
+
+body.dark-mode .site-footer {
+  background: #0e1511;
+  color: #edf0e9;
+}
+
+body.dark-mode .footer-mark {
+  color: #edf0e9;
+}
+
+/* Mobile navigation */
+
+@media(max-width:760px) {
+  body.dark-mode .main-nav {
+    background: #151d19;
+    border-color: #354139;
+  }
+
+  .theme-toggle {
+    margin-top: 4px;
+  }
+}
+
+/* Smooth transition */
+
+body,
+.site-header,
+.main-nav,
+.quote-section,
+.story-section,
+.story-values,
+.site-footer,
+.theme-toggle {
+  transition:
+    background-color .3s ease,
+    color .3s ease,
+    border-color .3s ease;
+}
